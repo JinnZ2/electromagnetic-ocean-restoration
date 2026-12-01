@@ -314,3 +314,10 @@ We welcome contributions in:
 Owner-authored work in this repository is dedicated to the public domain under CC0 1.0 Universal. See [LICENSE](LICENSE) and [LICENSE_HISTORY.md](LICENSE_HISTORY.md).
 
 The `legacy/` directory is retained as a historical record and contains its original MIT wording; that wording is preserved as provenance, not as a different current repository license. Copies obtained before 2026-10-15 under MIT remain available to their holders under those MIT terms. Any third-party material, if added, remains subject to its own notices and terms.
+
+
+<!-- independent-audit-project-v0.1 -->
+## Independent audit project
+
+Note 2026-12-01: This repository is linked to the [Independent Code Audit, Anchor Resilience and Historical Precedence Protocol v0.1](https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md) — **PROPOSED**. See the [oldest-first progress list](https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md) and [this repository’s current state](audit/PROJECT_STATUS.json). Publication is not audit completion or independent verification; original artifacts and registered baseline history remain intact.
+<!-- /independent-audit-project-v0.1 -->
