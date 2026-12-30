@@ -46,6 +46,10 @@ From [State of the Climate in 2025](https://journals.ametsoc.org/view/journals/b
 
 **Read this as scale, not as a mandate.** A community device buffers its own plume — meters to hundreds of meters. It does not move any number in that table. Ocean pH is set by global CO₂; local buffering helps a local ecosystem survive while the root cause is addressed elsewhere. This is triage, not cure.
 
+NEWER WORK 2026-12-29: Wynn-Edwards et al., "Alkalinity enhancement with sodium hydroxide in coastal ocean waters" · Sci Rep 16:1842 · doi:10.1038/s41598-025-31606-w · 2025-12-12 · ABSTRACT (open results excerpts); Savoie et al., "Novel field trial for ocean alkalinity enhancement using electrochemically derived aqueous alkalinity" · Front. Environ. Eng. 4:1641277 · 2025-09-19 · ABSTRACT
+relation: EXTENDS-AVAILABLE · OBSERVED
+scope: Two 2025 OAE field trials (Tasmania NaOH; Sequim Bay electrochemical alkalinity) both find the dosed plume dilutes to a few percent of full signal within metres of release — the "meters" half of the line above, now with field numbers. A stdlib check beside the carbonate model is in `equations/plume_dilution_check_2026-12-29.py` (M-move, WO-CURRENCY1C): dilution length ~1.3 m, an Omega=5 precipitation-heuristic ceiling near dTA ~231 µmol/kg (first-order, DERIVED), and Project Macoma (NCEI Accession 0315543, Port Angeles Harbor) registered as the validation set (PROPOSED; catalog lists non-public access). Not checked: the ~10% CO2 loss by secondary precipitation figure from the sweep row — full texts not read; filed as a GAP in the script. The README line above is kept as written.
+
 The report's other headline findings — Arctic sea-ice age collapse, 38 consecutive years of glacier loss, record Antarctic warmth, sea level at 111.2 mm above the 1993 baseline, 97 named tropical cyclones — are not integrated here because none of them is an input to, or a consequence of, the physics in `equations/`. They are not less important; they are just not what this code computes.
 
 ### Iron Fertilization
