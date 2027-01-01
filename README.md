@@ -50,6 +50,11 @@ NEWER WORK 2026-12-29: Wynn-Edwards et al., "Alkalinity enhancement with sodium 
 relation: EXTENDS-AVAILABLE · OBSERVED
 scope: Two 2025 OAE field trials (Tasmania NaOH; Sequim Bay electrochemical alkalinity) both find the dosed plume dilutes to a few percent of full signal within metres of release — the "meters" half of the line above, now with field numbers. A stdlib check beside the carbonate model is in `equations/plume_dilution_check_2026-12-29.py` (M-move, WO-CURRENCY1C): dilution length ~1.3 m, an Omega=5 precipitation-heuristic ceiling near dTA ~231 µmol/kg (first-order, DERIVED), and Project Macoma (NCEI Accession 0315543, Port Angeles Harbor) registered as the validation set (PROPOSED; catalog lists non-public access). Not checked: the ~10% CO2 loss by secondary precipitation figure from the sweep row — full texts not read; filed as a GAP in the script. The README line above is kept as written.
 
+MENDED 2026-12-31 (WO-CURRENCYFIX1, DeepSeek): EMPIRICAL COMPARISON
+OUTSTANDING — the Project Macoma trial (NCEI 0315543) is named as the
+validation set (PROPOSED); no held-out comparison has been run, the catalog
+lists access as non-public, and registration alone is not a check passed.
+
 The report's other headline findings — Arctic sea-ice age collapse, 38 consecutive years of glacier loss, record Antarctic warmth, sea level at 111.2 mm above the 1993 baseline, 97 named tropical cyclones — are not integrated here because none of them is an input to, or a consequence of, the physics in `equations/`. They are not less important; they are just not what this code computes.
 
 ### Iron Fertilization
